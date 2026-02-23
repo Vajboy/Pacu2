@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:viewBindingIgnore="true">
+
+    <!-- This file is redundant and causes a naming conflict with activity_splash_screen.xml on Windows. -->
+    <!-- It is being ignored to resolve the 'class ActivitySplashscreenBinding is public' error. -->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

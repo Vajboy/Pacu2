@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pacu_blue_primary">#2262E6</color>
+    <color name="pacu_blue_light">#EAF1FF</color>
+    <color name="pacu_blue_dark">#1A4DB3</color>
+    <color name="pacu_text_gray">#666666</color>
+    <color name="background_gray">#F5F5F5</color>
+
+    <!-- Functional Colors (Semantic Names) -->
+    <color name="page_background">#F8F9FA</color>
+    <color name="surface_background">#FFFFFF</color>
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#666666</color>
+    <color name="divider_color">#EEEEEE</color>
+    <color name="icon_tint">#000000</color>
+
+    <!-- Specific UI Colors -->
+    <color name="bg_light_green">#E7F6EC</color>
+    <color name="icon_green">#00A389</color>
+    <color name="bg_light_purple">#F4EBFB</color>
+    <color name="icon_purple">#8E33FF</color>
+    <color name="bg_light_orange">#FFF4E5</color>
+    <color name="icon_orange">#FF9800</color>
+
+    <color name="status_monitoring_bg">#FFF4E5</color>
+    <color name="status_monitoring_text">#FF9800</color>
+    <color name="status_stable_bg">#E7F6EC</color>
+    <color name="status_stable_text">#00A389</color>
+    <color name="status_critical_bg">#FDEEEE</color>
+    <color name="status_critical_text">#E53935</color>
+</resources>

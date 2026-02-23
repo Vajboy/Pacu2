@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Pacu">
+
+        <!-- Splash Screen (FIRST screen) -->
+        <activity
+            android:name=".splashscreen"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".OnboardingActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".SelectRoleActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DoctorDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".NurseDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RegisterPatientActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RegistrationSuccessActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".EnterVitalsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".VitalsSuccessActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PatientDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".IssueInstructionActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".InstructionSentActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".InstructionSuccessActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CareOrdersActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LiveMonitorActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PatientHistoryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".FindPatientActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ShiftHandoverActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".HandoverSuccessActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AlertsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".NotificationsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AppSettingsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PrivacySecurityActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".HelpSupportActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DoctorRegisterActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+
+    </application>
+
+</manifest>

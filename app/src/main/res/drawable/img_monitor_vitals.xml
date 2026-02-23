@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+
+    <!-- Monitor Screen Background -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M5,5h190v140h-190z" />
+
+    <!-- Grid lines for medical look -->
+    <path
+        android:strokeColor="#333333"
+        android:strokeWidth="0.5"
+        android:pathData="M5,35h190M5,65h190M5,95h190M5,125h190M40,5v140M80,5v140M120,5v140M160,5v140" />
+
+    <!-- Heart Rate Waveform (Green) -->
+    <path
+        android:strokeColor="#00FF00"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M20,50h20l5,-25l10,50l5,-25h20l5,-25l10,50l5,-25h20l5,-25l10,50l5,-25h40" />
+
+    <!-- SpO2 Waveform (Cyan) -->
+    <path
+        android:strokeColor="#00FFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M20,85c10,0 10,-10 20,-10s10,10 20,10s10,-10 20,-10s10,10 20,10s10,-10 20,-10s10,10 20,10" />
+
+    <!-- Blood Pressure Line (Yellow) -->
+    <path
+        android:strokeColor="#FFFF00"
+        android:strokeWidth="1"
+        android:pathData="M20,115h160" />
+
+    <!-- Visual indicators representing digital numbers (Simplified as blocks) -->
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M165,20h15v10h-15z" /> <!-- Represents HR number -->
+
+    <path
+        android:fillColor="#00FFFF"
+        android:pathData="M165,75h20v8h-20z" /> <!-- Represents SpO2 number -->
+
+</vector>
